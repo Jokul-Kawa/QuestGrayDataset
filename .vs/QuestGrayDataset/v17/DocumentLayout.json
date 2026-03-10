@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B92A445-AFB1-CE57-B845-338C9CA4116B}|Assembly-CSharp.csproj|d:\\luchenzhou\\unityhub\\projects\\questgraydataset\\assets\\scripts\\questdualgraydatasetrecorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B92A445-AFB1-CE57-B845-338C9CA4116B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questdualgraydatasetrecorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B92A445-AFB1-CE57-B845-338C9CA4116B}|Assembly-CSharp.csproj|d:\\luchenzhou\\unityhub\\projects\\questgraydataset\\assets\\scripts\\questpcapermissiononce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B92A445-AFB1-CE57-B845-338C9CA4116B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\questpcapermissiononce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Plugins\\Android\\AndroidManifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Plugins\\Android\\AndroidManifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuestDualGrayDatasetRecorder.cs",
+              "DocumentMoniker": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Scripts\\QuestDualGrayDatasetRecorder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\QuestDualGrayDatasetRecorder.cs",
+              "ToolTip": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Scripts\\QuestDualGrayDatasetRecorder.cs",
+              "RelativeToolTip": "Assets\\Scripts\\QuestDualGrayDatasetRecorder.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAwNIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:06:49.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuestPcaPermissionOnce.cs",
+              "DocumentMoniker": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Scripts\\QuestPcaPermissionOnce.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\QuestPcaPermissionOnce.cs",
+              "ToolTip": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Scripts\\QuestPcaPermissionOnce.cs",
+              "RelativeToolTip": "Assets\\Scripts\\QuestPcaPermissionOnce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T03:37:39.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "ToolTip": "D:\\luchenzhou\\UnityHub\\projects\\QuestGrayDataset\\Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "Assets\\Plugins\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-03-09T03:33:45.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
